@@ -1,0 +1,3 @@
+D:/work/free_code/win_p2p/build/CMakeFiles/win_p2p.dir
+D:/work/free_code/win_p2p/build/CMakeFiles/edit_cache.dir
+D:/work/free_code/win_p2p/build/CMakeFiles/rebuild_cache.dir
